@@ -1,0 +1,24 @@
+{
+  "name": "panel-turnero-wpp-kapso",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Panel de horarios y cupos para integrar en el cliente del Turnero",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@material-ui/core": "4.12.4",
+    "@material-ui/icons": "4.11.3",
+    "react": "17.0.2",
+    "react-day-picker": "7.4.10",
+    "react-dom": "17.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  }
+}
